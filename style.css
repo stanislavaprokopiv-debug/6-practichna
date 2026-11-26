@@ -1,0 +1,647 @@
+/* =========================
+   ГЛОБАЛЬНЕ СКИДАННЯ
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   ПЛАВНА НАВІГАЦІЯ
+   ========================= */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+
+/* =========================
+   ЗАГАЛЬНІ НАЛАШТУВАННЯ
+   ========================= */
+
+body {
+    background-color: #eef5e9;
+    font-family: Arial, sans-serif;
+    color: #263326;
+    line-height: 1.6;
+    padding-top: 70px;
+}
+
+
+/* =========================
+   СЕМАНТИЧНІ ЕЛЕМЕНТИ
+   ========================= */
+
+main,
+section,
+article,
+aside,
+footer {
+    display: block;
+}
+
+
+/* =========================
+   FIXED HEADER
+   ========================= */
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    background-color: #304d30;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+
+    z-index: 1000;
+}
+
+
+.header-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Логотип */
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   НАВІГАЦІЯ
+   ========================= */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    list-style: none;
+}
+
+
+.nav-menu a {
+    display: block;
+
+    color: white;
+    text-decoration: none;
+
+    padding: 8px 12px;
+    border-radius: 6px;
+
+    transition: background-color 0.3s;
+}
+
+
+.nav-menu a:hover {
+    background-color: #4d704d;
+}
+
+
+/* =========================
+   СЕКЦІЇ
+   ========================= */
+
+.section {
+    padding: 60px 20px;
+    background-color: white;
+}
+
+
+.section-alt {
+    background-color: #e2ebdf;
+}
+
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   ЗАГОЛОВКИ
+   ========================= */
+
+h1 {
+    color: #304d30;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+
+h2 {
+    color: #304d30;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+
+h3 {
+    color: #304d30;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+
+p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   ГОЛОВНЕ ЗОБРАЖЕННЯ
+   ========================= */
+
+.main-image {
+    display: block;
+
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+
+    margin: 0 auto 20px;
+
+    border: 3px solid #304d30;
+    border-radius: 10px;
+}
+
+
+.intro {
+    text-align: center;
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   ASIDE
+   ========================= */
+
+aside {
+    margin-top: 30px;
+    padding: 20px;
+
+    background-color: #f0f6ed;
+
+    border-left: 5px solid #4d704d;
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-style: italic;
+}
+
+
+aside h3 {
+    margin-bottom: 8px;
+    font-style: normal;
+}
+
+
+aside p {
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   FLEXBOX КАРТКИ
+   ========================= */
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+
+.card {
+    position: relative;
+
+    flex: 1;
+
+    background-color: white;
+    padding: 25px;
+
+    border: 2px solid #b8cbb5;
+    border-radius: 10px;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Бейдж */
+
+.badge {
+    position: absolute;
+
+    top: -10px;
+    right: 15px;
+
+    background-color: #d94b3d;
+    color: white;
+
+    padding: 5px 12px;
+
+    border-radius: 15px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================
+   CSS GRID
+   ========================= */
+
+.grid-gallery {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.gallery-item {
+    background-color: white;
+
+    padding: 15px;
+
+    border: 2px solid #b8cbb5;
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+
+.gallery-item p {
+    margin: 0;
+    font-weight: bold;
+}
+
+
+/* =========================
+   ТАБЛИЦЯ
+   ========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+th,
+td {
+    border: 1px solid #8fa58b;
+    padding: 12px;
+    text-align: left;
+}
+
+
+th {
+    background-color: #304d30;
+    color: white;
+}
+
+
+/* =========================
+   ФОРМА ЗВОРОТНОГО ЗВ'ЯЗКУ
+   ========================= */
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+
+    background-color: white;
+
+    padding: 30px;
+
+    border: 1px solid #b8cbb5;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Групи полів */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+/* Мітки */
+
+form label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    font-weight: 600;
+}
+
+
+/* Поля введення */
+
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+
+    background-color: white;
+}
+
+
+/* Текстова область */
+
+form textarea {
+    resize: vertical;
+}
+
+
+/* =========================
+   FOCUS
+   ========================= */
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #2563eb;
+
+    outline: none;
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+
+/* =========================
+   РАДІОКНОПКИ
+   ========================= */
+
+.form-label {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+
+.radio-option input[type="radio"] {
+    width: auto;
+}
+
+
+.radio-option label {
+    display: inline;
+    margin: 0;
+    font-weight: normal;
+}
+
+
+/* =========================
+   ЧЕКБОКС
+   ========================= */
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+}
+
+
+.checkbox-group label {
+    display: inline;
+    margin: 0;
+    font-weight: normal;
+}
+
+
+/* =========================
+   КНОПКА ВІДПРАВЛЕННЯ
+   ========================= */
+
+button[type="submit"] {
+    width: 100%;
+
+    padding: 12px 20px;
+
+    background-color: #304d30;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+
+button[type="submit"]:hover {
+    background-color: #4d704d;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    background-color: #304d30;
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+
+footer p {
+    margin: 5px 0;
+}
+
+
+/* =========================
+   КНОПКА ПОВЕРНЕННЯ НАГОРУ
+   ========================= */
+
+.back-to-top {
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #304d30;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+
+    z-index: 999;
+
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+
+.back-to-top:hover {
+    background-color: #4d704d;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   АДАПТИВНІСТЬ
+   ========================= */
+
+@media (max-width: 800px) {
+
+    .header-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+    body {
+        padding-top: 110px;
+    }
+
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+
+    .cards {
+        flex-direction: column;
+    }
+
+
+    .grid-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   МОБІЛЬНА ВЕРСІЯ
+   ========================= */
+
+@media (max-width: 500px) {
+
+    .grid-gallery {
+        grid-template-columns: 1fr;
+    }
+
+
+    h1 {
+        font-size: 28px;
+    }
+
+
+    h2 {
+        font-size: 24px;
+    }
+
+
+    .nav-menu {
+        gap: 3px;
+    }
+
+
+    .nav-menu a {
+        padding: 6px 8px;
+        font-size: 14px;
+    }
+
+
+    form {
+        padding: 20px;
+    }
+
+
+    .radio-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
